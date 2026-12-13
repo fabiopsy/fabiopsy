@@ -1,6 +1,6 @@
 ## Oi, eu sou o Fábio! 👋
 
-Desenvolvedor e criador de produtos web — apaixonado por tecnologia, educação e por resolver problemas reais através da programação.
+Desenvolvedor apaixonado por tecnologia e por resolver problemas reais através da programação.
 
 Fora do teclado, ando explorando alguns países, brincando muito com meu filhão, tirando fotos, quebrando a cabeça e tomando choques com projetos caseiros, fazendo trilhas na Bahia e socializando. 🍻
 
