@@ -20,7 +20,6 @@ Tenho focado no desenvolvimento e crescimento dos meus próprios SaaS:
 | **[Controle de Loja](https://controledeloja.com.br/)** | Gestão e controle para lojas do varejo | [`controledeloja.com.br ↗`](https://controledeloja.com.br/) |
 | **[Aperta Lá](https://apertala.com.br/)** | Replay instantâneo para quadras esportivas | [`apertala.com.br ↗`](https://apertala.com.br/) |
 | **[Quero Quadras](https://queroquadras.com.br/)** | Sistema de reservas para arenas | [`queroquadras.com.br ↗`](https://queroquadras.com.br/) |
-| **[Gestor da Obra](https://gestordaobra.com.br/)** | Gestão e controle para obras | [`gestordaobra.com.br ↗`](https://gestordaobra.com.br/) |
 | **[FutZap](https://futzap.app/)** | Onde assistir aos principais campeonatos | [`futzap.app ↗`](https://futzap.app/) |
 
 ---
