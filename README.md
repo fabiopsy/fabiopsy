@@ -40,7 +40,7 @@ Tenho focado no desenvolvimento e crescimento dos meus próprios SaaS:
 
 🇧🇷 Brasil · 🇺🇸 Estados Unidos · 🇩🇪 Alemanha · 🇧🇪 Bélgica · 🇮🇪 Irlanda · 🇳🇱 Holanda · 🇬🇧 Inglaterra
 
-> **Estados Unidos (`5x`)** — Diversas passagens pelo **Vale do Silício a convite do Google**, além de paradas por Nova York, Nova Jersey, São Francisco, Los Angeles, Las Vegas e pelo Grand Canyon no Arizona.
+> **Estados Unidos (`5x`)** - Diversas passagens pelo **Vale do Silício a convite do Google**, além de paradas por Nova York, Nova Jersey, São Francisco, Los Angeles, Las Vegas e pelo Grand Canyon no Arizona.
 
 ---
 
